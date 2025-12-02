@@ -1,0 +1,10 @@
+flask
+flask-socketio
+flask-sqlalchemy
+flask-cors
+psycopg2-binary
+python-dotenv
+opencv-python-headless
+deepface
+eventlet
+gunicorn
